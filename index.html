@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF6EF" />
+
+  <title>Lance Sisante — Web Developer · Laguna, Philippines</title>
+  <meta name="description" content="Final-year BS Information Technology student at LSPU. I build websites and small web apps with HTML, CSS, JavaScript, Python, and MySQL. Available for freelance and entry-level roles." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lance Sisante — Web Developer" />
+  <meta property="og:description" content="Final-year IT student building websites and small web apps. Available for freelance and entry-level roles." />
+  <meta property="og:image" content="og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =================== NAV =================== -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav__brand" aria-label="Lance Sisante — home"><span class="nav__brand-full">LANCE SISANTE</span><span class="nav__brand-short">LS</span><span class="nav__brand-dot">*</span></a>
+    <div class="nav__links" id="nav-links">
+      <a href="#home" class="nav__link" data-section="home">Index</a>
+      <a href="#stack" class="nav__link" data-section="stack">Stack</a>
+      <a href="#work" class="nav__link" data-section="work">Work</a>
+      <a href="#certs" class="nav__link" data-section="certs">Certs</a>
+      <a href="#about" class="nav__link" data-section="about">About</a>
+      <a href="#contact" class="nav__link nav__link--cta" data-section="contact">Get in touch</a>
+    </div>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="theme-toggle__sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.9" y1="4.9" x2="7" y2="7"></line><line x1="17" y1="17" x2="19.1" y2="19.1"></line><line x1="4.9" y1="19.1" x2="7" y2="17"></line><line x1="17" y1="7" x2="19.1" y2="4.9"></line></svg>
+        <svg class="theme-toggle__moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+      <a href="#contact" class="nav__cta">Get in touch</a>
+      <button class="nav__menu-btn" id="nav-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav__menu-bar"></span>
+        <span class="nav__menu-bar"></span>
+        <span class="nav__menu-bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- =================== HERO =================== -->
+    <section id="home" class="hero" data-screen-label="Hero">
+      <div class="hero__inner container">
+        <div class="hero__topline reveal">
+          <span class="tag tag--solid"><span class="status-dot"></span>Open to work · 2026</span>
+          <span class="tag">Laguna, Philippines · GMT+8</span>
+        </div>
+        <h1 class="hero__title">
+          <span class="hero__line"><span class="hero__word" style="--d:0ms">TURNING</span> <span class="hero__word" style="--d:80ms">IDEAS</span></span>
+          <span class="hero__line"><span class="hero__word" style="--d:170ms">INTO</span></span>
+          <span class="hero__line"><span class="hero__word hero__word--accent" style="--d:260ms">INTERACTIVE</span></span>
+          <span class="hero__line"><span class="hero__word" style="--d:360ms">WEB</span> <span class="hero__word hero__word--outline" style="--d:450ms">EXPERIENCES<span class="emph">.</span></span></span>
+        </h1>
+        <div class="hero__foot reveal" style="--d:800ms">
+          <p class="hero__blurb">Lance Sisante — final-year BS IT student at LSPU. Python, MySQL, and a clean front end. Learning by shipping.</p>
+          <a href="#work" class="hero__scroll" aria-label="See work">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="4" x2="12" y2="20"></line><polyline points="5 13 12 20 19 13"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== STACK (BENTO) =================== -->
+    <section id="stack" class="container section" data-screen-label="Stack">
+      <header class="section__head reveal">
+        <h2 class="section__title">Stack</h2>
+        <span class="meta-mono">/ what I work with</span>
+      </header>
+      <div class="bento">
+        <article class="bento-card bento-card--wide reveal" style="--d:0ms">
+          <span class="bento-card__idx">01</span>
+          <h3 class="bento-card__name">JavaScript</h3>
+          <p class="bento-card__note">Vanilla JS for DOM, fetch, and interactive UI. Async/await, modules, modern browser APIs.</p>
+          <span class="tag">Front-end</span>
+        </article>
+        <article class="bento-card reveal" style="--d:80ms">
+          <span class="bento-card__idx">02</span>
+          <h3 class="bento-card__name">HTML</h3>
+          <p class="bento-card__note">Semantic, accessible markup. Forms, ARIA, structured data.</p>
+          <span class="tag">Markup</span>
+        </article>
+        <article class="bento-card reveal" style="--d:160ms">
+          <span class="bento-card__idx">03</span>
+          <h3 class="bento-card__name">CSS</h3>
+          <p class="bento-card__note">Flexbox, grid, custom properties, responsive layouts. No framework needed for most jobs.</p>
+          <span class="tag">Styling</span>
+        </article>
+        <article class="bento-card bento-card--accent reveal" style="--d:240ms">
+          <span class="bento-card__idx">04</span>
+          <h3 class="bento-card__name">Python</h3>
+          <p class="bento-card__note">Server-side logic, small scripts, automation, and database glue. Flask for quick APIs.</p>
+          <span class="tag tag--onaccent">Back-end</span>
+        </article>
+        <article class="bento-card reveal" style="--d:320ms">
+          <span class="bento-card__idx">05</span>
+          <h3 class="bento-card__name">MySQL</h3>
+          <p class="bento-card__note">Schema design, JOINs, indexes, and writing queries that don't melt the server.</p>
+          <span class="tag">Database</span>
+        </article>
+        <article class="bento-card bento-card--tools reveal" style="--d:400ms">
+          <span class="bento-card__idx">06</span>
+          <h3 class="bento-card__name">Toolbox</h3>
+          <p class="bento-card__note">VS Code · Git · MySQL Workbench · Figma</p>
+          <span class="tag">Daily drivers</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================== WORK =================== -->
+    <section id="work" class="container section" data-screen-label="Work">
+      <header class="section__head reveal">
+        <h2 class="section__title">Selected work</h2>
+        <span class="meta-mono">/ 2023 — now</span>
+      </header>
+      <div class="proj-list" id="proj-list">
+        <!-- rendered by main.js -->
+      </div>
+    </section>
+
+    <!-- =================== CERTIFICATIONS =================== -->
+    <section id="certs" class="container section" data-screen-label="Certifications">
+      <header class="section__head reveal">
+        <h2 class="section__title">Certifications</h2>
+        <span class="meta-mono">/ proof of work</span>
+      </header>
+      <div class="cert-grid" id="cert-grid">
+        <!-- rendered by main.js -->
+      </div>
+    </section>
+
+    <!-- =================== ABOUT =================== -->
+    <section id="about" class="container section" data-screen-label="About">
+      <header class="section__head reveal">
+        <h2 class="section__title">About</h2>
+        <span class="meta-mono">/ hello</span>
+      </header>
+      <div class="about">
+        <p class="lead reveal" style="--d:80ms">
+          I'm Lance — a final-year BS Information Technology student at Laguna State Polytechnic University. I build websites and small web apps, <span class="emph">learning by shipping</span>. Open to freelance projects and entry-level roles starting 2026.
+        </p>
+        <dl class="facts reveal" style="--d:160ms">
+          <div class="fact"><dt>Studying</dt><dd>BS Information Technology · LSPU</dd></div>
+          <div class="fact"><dt>Graduating</dt><dd>2026</dd></div>
+          <div class="fact"><dt>Based</dt><dd>Laguna, Philippines · GMT+8</dd></div>
+          <div class="fact"><dt>Tools</dt><dd>VS Code, Git, MySQL Workbench, Figma</dd></div>
+          <div class="fact"><dt>Looking for</dt><dd>Freelance work · entry-level dev roles</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- =================== CONTACT =================== -->
+    <section id="contact" class="section section--contact" data-screen-label="Contact">
+      <div class="container">
+        <h2 class="contact__title reveal">
+          <span class="contact__title-line">HAVE A PROJECT</span>
+          <span class="contact__title-line">OR A <span class="hero__word--outline">ROLE</span> IN MIND?</span>
+        </h2>
+        <form id="contact-form" class="contact-form reveal" style="--d:160ms" novalidate>
+          <div class="contact-form__row">
+            <label class="field">
+              <span class="field__label">Name</span>
+              <input class="field__input" type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">Message</span>
+            <textarea class="field__textarea" name="message" rows="4" placeholder="A few lines about the project or role…" required></textarea>
+          </label>
+          <div class="contact-form__submit">
+            <button type="submit" class="btn btn--primary" id="submit-btn">
+              <span class="btn__label">Send message</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+            <a href="mailto:sisantelance@gmail.com" class="meta-mono meta-mono--link">or — sisantelance@gmail.com</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="footer__status"><span class="status-dot"></span>Open to work · 2026</div>
+    <div class="footer__socials">
+      <a href="https://github.com/Lanzcyyy" target="_blank" rel="noreferrer" class="footer__social" aria-label="GitHub">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+      </a>
+      <a href="mailto:sisantelance@gmail.com" class="footer__social" aria-label="Email">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg>
+      </a>
+    </div>
+    <div class="footer__meta">
+      <span id="clock">— LAGUNA</span>
+      <span>© 2026 Lance Sisante</span>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

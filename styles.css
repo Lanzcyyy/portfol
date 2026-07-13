@@ -1,0 +1,6 @@
+/* ==========================================================================
+   Root stylesheet — single entry point for this design system.
+   Imports the current foundations + components. (archive/ is intentionally
+   excluded — it holds the previous version of the portfolio.)
+   ========================================================================== */
+@import url("style.css");

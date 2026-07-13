@@ -1,0 +1,114 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "archive/**",
+              "main.js",
+              "ui_kits/portfolio/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Archivo|Archivo Black|Space Mono))/i]",
+        "message": "Font not provided by the design system. Available: Archivo, Archivo Black, Space Mono."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {},
+    "tokens": [
+      "--accent",
+      "--accent-fg",
+      "--accent-hover",
+      "--bg",
+      "--ease",
+      "--ease-out",
+      "--ember-100",
+      "--ember-500",
+      "--ember-600",
+      "--fg",
+      "--fg-faint",
+      "--fg-muted",
+      "--font-body",
+      "--font-display",
+      "--font-mono",
+      "--ink-1",
+      "--ink-2",
+      "--ink-3",
+      "--line",
+      "--paper-0",
+      "--paper-1",
+      "--paper-2",
+      "--rule",
+      "--shadow-c",
+      "--success",
+      "--surface"
+    ],
+    "tokenKinds": {
+      "--paper-0": "color",
+      "--paper-1": "color",
+      "--paper-2": "color",
+      "--ink-1": "color",
+      "--ink-2": "color",
+      "--ink-3": "color",
+      "--ember-500": "color",
+      "--ember-600": "color",
+      "--ember-100": "color",
+      "--bg": "color",
+      "--surface": "color",
+      "--fg": "color",
+      "--fg-muted": "color",
+      "--fg-faint": "color",
+      "--accent": "color",
+      "--accent-hover": "color",
+      "--accent-fg": "color",
+      "--line": "color",
+      "--rule": "color",
+      "--shadow-c": "shadow",
+      "--success": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--font-mono": "font",
+      "--ease": "other",
+      "--ease-out": "other"
+    },
+    "fontFamilies": [
+      "Archivo",
+      "Archivo Black",
+      "Space Mono"
+    ]
+  }
+}
