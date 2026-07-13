@@ -168,3 +168,5 @@ Drop the `.woff2` files into `fonts/` and switch the `@import` at the top of `co
 | Kit | Path | What it shows |
 | --- | --- | --- |
 | Portfolio | `ui_kits/portfolio/index.html` | The full portfolio site — home, work index, project case, about, contact. Click-thru interactive. |
+#   p o r t f o l  
+ 
