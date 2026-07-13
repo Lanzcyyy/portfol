@@ -11,7 +11,7 @@
 // 3. Paste it below, replacing the placeholder. Save. That's it — form is live.
 // If you leave the placeholder, the form falls back to opening the user's mail
 // client with the message pre-filled.
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xzdnbevn";
 
 /* ---------------- Theme (light / dark) ------------------------------------ */
 (function theme() {
